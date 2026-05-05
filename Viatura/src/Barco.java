@@ -20,9 +20,9 @@ public class Barco extends Viatura {
         System.out.println("Tipo de carro: " + getTipoCarro());
         System.out.println("Velocidade Maxima: " + getVelMaxima());
         if (temPiscina) {
-            System.out.println("Tem niggers :-) ");
+            System.out.println("Tem piscina :-) ");
         } else { 
-            System.out.println("NAO tem niggers :-( ");
+            System.out.println("NAO tem piscina :-( ");
         }
     }
 

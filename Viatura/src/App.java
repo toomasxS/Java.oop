@@ -3,12 +3,15 @@ public class App {
         //
         //System.out.println("Hello World");
 
-        Barco carro = new Barco();
+        /*Barco carro = new Barco();
         carro.setNumRodas(4);
         carro.setTipoCarro("Carro Desportivo");
-        carro.setVelMaxima(120);
+        carro.setVelMaxima(120);*/
 
-        carro.mostraInfo();
+        Cruzeiro carro = new Cruzeiro();
+        
+        //carro.mostraInfo();
+        carro.mostraInfoCruzeiro();
     }
 
 }
